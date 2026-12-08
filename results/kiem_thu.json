@@ -1,0 +1,58 @@
+[
+  {
+    "ma": "TC-F1",
+    "noi_dung": "Lọc Gaussian ảnh hằng số 128 (D0 = 20)",
+    "ky_vong": "Đáp ứng = 0",
+    "ket_qua": "max |g| = 0,0",
+    "dat": true
+  },
+  {
+    "ma": "TC-F2",
+    "noi_dung": "Lọc Butterworth ảnh hằng số 128 (D0 = 20)",
+    "ky_vong": "Đáp ứng = 0",
+    "ket_qua": "max |g| = 0,0",
+    "dat": true
+  },
+  {
+    "ma": "TC-F3",
+    "noi_dung": "H Butterworth tại tâm phổ",
+    "ky_vong": "0",
+    "ket_qua": "0,0",
+    "dat": true
+  },
+  {
+    "ma": "TC-F4",
+    "noi_dung": "H Gaussian tại tâm phổ",
+    "ky_vong": "0",
+    "ket_qua": "0,0",
+    "dat": true
+  },
+  {
+    "ma": "TC-F5",
+    "noi_dung": "H Butterworth tại D = D0 (n = 3)",
+    "ky_vong": "0,5",
+    "ket_qua": "0,500",
+    "dat": true
+  },
+  {
+    "ma": "TC-F6",
+    "noi_dung": "H Gaussian tại D = D0",
+    "ky_vong": "1 − e^(−0,5) ≈ 0,393",
+    "ket_qua": "0,393",
+    "dat": true
+  },
+  {
+    "ma": "TC-F7",
+    "noi_dung": "Ảnh bước nhảy tại cột 16, Gaussian D0 = 5, p = 10%",
+    "ky_vong": "Biên quanh cột 15–16",
+    "ket_qua": "Biên ở cột 14–17, cực đại ở cột 15",
+    "dat": true
+  },
+  {
+    "ma": "TC-F8",
+    "noi_dung": "Nhị phân hóa Sobel trên ảnh sạch với p = 10% (đa số điểm có đáp ứng 0)",
+    "ky_vong": "Không chọn điểm có đáp ứng 0",
+    "ket_qua": "Giữ 4,0% điểm ảnh",
+    "dat": true
+  }
+]

@@ -1,0 +1,55 @@
+Đã ghi results\ket_qua.json
+== synthetic_clean
+Sobel (tham chiếu) D0=-   n=-  pct= 4% P=1.000 R=1.000 F1=1.000
+Gaussian           D0=5   n=-  pct= 8% P=0.396 R=0.519 F1=0.449
+Butterworth        D0=5   n=1  pct= 8% P=0.390 R=0.519 F1=0.445
+Butterworth        D0=5   n=2  pct=10% P=0.362 R=0.519 F1=0.426
+Butterworth        D0=5   n=4  pct=10% P=0.359 R=0.519 F1=0.424
+Gaussian           D0=10  n=-  pct=20% P=0.415 R=1.000 F1=0.587
+Butterworth        D0=10  n=1  pct= 6% P=0.594 R=0.519 F1=0.554
+Butterworth        D0=10  n=2  pct=20% P=0.386 R=1.000 F1=0.557
+Butterworth        D0=10  n=4  pct= 6% P=0.544 R=0.519 F1=0.531
+Gaussian           D0=20  n=-  pct=10% P=0.705 R=1.000 F1=0.827
+Butterworth        D0=20  n=1  pct=12% P=0.588 R=1.000 F1=0.740
+Butterworth        D0=20  n=2  pct=12% P=0.639 R=1.000 F1=0.780
+Butterworth        D0=20  n=4  pct=12% P=0.640 R=1.000 F1=0.781
+Gaussian           D0=30  n=-  pct= 8% P=0.889 R=1.000 F1=0.941
+Butterworth        D0=30  n=1  pct=10% P=0.719 R=1.000 F1=0.836
+Butterworth        D0=30  n=2  pct= 8% P=0.875 R=1.000 F1=0.933
+Butterworth        D0=30  n=4  pct= 8% P=0.873 R=1.000 F1=0.932
+Gaussian           D0=40  n=-  pct= 6% P=0.972 R=1.000 F1=0.986
+Butterworth        D0=40  n=1  pct= 8% P=0.871 R=1.000 F1=0.931
+Butterworth        D0=40  n=2  pct= 6% P=0.962 R=1.000 F1=0.981
+Butterworth        D0=40  n=4  pct= 6% P=0.955 R=1.000 F1=0.977
+Gaussian           D0=60  n=-  pct= 6% P=1.000 R=1.000 F1=1.000
+Butterworth        D0=60  n=1  pct= 6% P=0.971 R=1.000 F1=0.985
+Butterworth        D0=60  n=2  pct= 6% P=1.000 R=1.000 F1=1.000
+Butterworth        D0=60  n=4  pct= 6% P=0.892 R=1.000 F1=0.943
+== synthetic_noisy_sigma15
+Sobel (tham chiếu) D0=-   n=-  pct= 4% P=0.755 R=0.993 F1=0.858
+Gaussian           D0=5   n=-  pct= 8% P=0.370 R=0.652 F1=0.472
+Butterworth        D0=5   n=1  pct= 6% P=0.370 R=0.576 F1=0.450
+Butterworth        D0=5   n=2  pct= 8% P=0.355 R=0.637 F1=0.456
+Butterworth        D0=5   n=4  pct= 6% P=0.395 R=0.566 F1=0.465
+Gaussian           D0=10  n=-  pct= 6% P=0.556 R=0.730 F1=0.632
+Butterworth        D0=10  n=1  pct= 4% P=0.606 R=0.615 F1=0.611
+Butterworth        D0=10  n=2  pct= 6% P=0.534 R=0.695 F1=0.604
+Butterworth        D0=10  n=4  pct= 6% P=0.520 R=0.672 F1=0.586
+Gaussian           D0=20  n=-  pct= 4% P=0.749 R=0.779 F1=0.764
+Butterworth        D0=20  n=1  pct= 4% P=0.710 R=0.748 F1=0.729
+Butterworth        D0=20  n=2  pct= 4% P=0.745 R=0.748 F1=0.747
+Butterworth        D0=20  n=4  pct= 4% P=0.743 R=0.737 F1=0.740
+Gaussian           D0=30  n=-  pct= 4% P=0.692 R=0.846 F1=0.761
+Butterworth        D0=30  n=1  pct= 4% P=0.692 R=0.822 F1=0.751
+Butterworth        D0=30  n=2  pct= 4% P=0.719 R=0.844 F1=0.777
+Butterworth        D0=30  n=4  pct= 4% P=0.722 R=0.832 F1=0.773
+Gaussian           D0=40  n=-  pct= 2% P=0.836 R=0.699 F1=0.761
+Butterworth        D0=40  n=1  pct= 2% P=0.848 R=0.672 F1=0.750
+Butterworth        D0=40  n=2  pct= 2% P=0.860 R=0.686 F1=0.763
+Butterworth        D0=40  n=4  pct= 2% P=0.870 R=0.683 F1=0.765
+Gaussian           D0=60  n=-  pct= 2% P=0.692 R=0.713 F1=0.702
+Butterworth        D0=60  n=1  pct= 2% P=0.753 R=0.702 F1=0.727
+Butterworth        D0=60  n=2  pct= 2% P=0.737 R=0.711 F1=0.724
+Butterworth        D0=60  n=4  pct= 2% P=0.738 R=0.713 F1=0.725
+== real [{'image': 'anh_1', 'shape': [320, 512], 'filter': 'gaussian', 'D0': 15, 'n': None, 'edge_fraction_10pct': 0.1}, {'image': 'anh_1', 'shape': [320, 512], 'filter': 'butterworth', 'D0': 15, 'n': 2, 'edge_fraction_10pct': 0.1}, {'image': 'anh_2', 'shape': [320, 512], 'filter': 'gaussian', 'D0': 15, 'n': None, 'edge_fraction_10pct': 0.1}, {'image': 'anh_2', 'shape': [320, 512], 'filter': 'butterworth', 'D0': 15, 'n': 2, 'edge_fraction_10pct': 0.1}]
+== timing [{'size': 256, 'filter': 'gaussian', 'time_ms': 82.58209999985411}, {'size': 256, 'filter': 'butterworth', 'time_ms': 80.57150000240654}, {'size': 512, 'filter': 'gaussian', 'time_ms': 413.0585000020801}, {'size': 512, 'filter': 'butterworth', 'time_ms': 450.9635999966122}, {'size': 1024, 'filter': 'gaussian', 'time_ms': 1988.9067000003706}, {'size': 1024, 'filter': 'butterworth', 'time_ms': 1756.9015000008221}]
